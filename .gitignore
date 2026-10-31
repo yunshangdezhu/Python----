@@ -14,6 +14,7 @@ study_planner_data.json
 # 文档构建中间产物（QA 渲染、探针文件）
 qa/
 qa_probe/
+_qa_slides/
 probe_*.pptx
 probe.cjs
 
