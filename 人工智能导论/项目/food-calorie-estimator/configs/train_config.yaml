@@ -1,0 +1,18 @@
+# Training config for improved accuracy
+seed: 42
+batch_size: 64
+num_workers: 4
+epochs_head: 10
+epochs_finetune: 25
+lr_head: 0.001
+lr_finetune: 0.00005
+model_name: efficientnet_b0
+freeze_until: features.6
+quick_train_per_class: 300
+quick_test_per_class: 100
+full_train_per_class: 750
+full_test_per_class: 250
+weight_decay: 0.02
+unfreeze_blocks: 5
+label_smoothing: 0.1
+mixup_alpha: 0.2

@@ -1,0 +1,18 @@
+# Core
+torch>=2.0
+torchvision>=0.15
+gradio>=4.0
+numpy
+pillow
+matplotlib
+scikit-learn
+tqdm
+pandas
+pyyaml
+
+# Testing
+pytest
+
+# Optional / vision
+opencv-python
+grad-cam

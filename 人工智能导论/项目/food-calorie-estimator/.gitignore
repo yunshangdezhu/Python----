@@ -1,0 +1,15 @@
+# 数据与模型产物
+data/
+models/
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+venv/
+.venv/
+.env
+*.egg-info/
