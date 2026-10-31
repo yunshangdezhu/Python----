@@ -10,3 +10,9 @@ __pycache__/
 
 # 程序运行时的本地存档（示例数据内置在代码中，无需入库）
 study_planner_data.json
+
+# 文档构建中间产物（QA 渲染、探针文件）
+qa/
+qa_probe/
+probe_*.pptx
+probe.cjs
