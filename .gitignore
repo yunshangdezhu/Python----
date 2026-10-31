@@ -16,3 +16,11 @@ qa/
 qa_probe/
 probe_*.pptx
 probe.cjs
+
+# ppt-master 工程缓存 / 派生产物（规格、SVG 源稿与资源入库；缓存与副本不入库）
+**/projects/**/backup/
+**/projects/**/exports/
+**/projects/**/live_preview/
+**/projects/**/validation/
+**/projects/**/svg_final/
+**/projects/**/sources/
