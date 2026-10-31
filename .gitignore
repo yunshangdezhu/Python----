@@ -1,0 +1,12 @@
+# Office 临时锁文件（打开文档时自动生成，不应入库）
+~$*
+
+# Python 运行缓存
+__pycache__/
+*.pyc
+
+# 编辑器 / 工具本地状态
+.mimocode/
+
+# 程序运行时的本地存档（示例数据内置在代码中，无需入库）
+study_planner_data.json
